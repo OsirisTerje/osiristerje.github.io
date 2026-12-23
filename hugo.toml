@@ -78,10 +78,11 @@ SectionPagesMenu = ""
 [params]
   date_format = "2006-01-02"
   contentWidth = "max-w-16x1"
-  custom_css = ["custom.css","syntax.css","chroma.css"]
   toc = true
   copyright-year = 2009
   mainSections = []
+  [params.ananke]
+    custom_css = ["custom.css","syntax.css","chroma.css"]
 
 [taxonomies]
   category = "categories"

@@ -1,5 +1,6 @@
-# Sample workflow for building and deploying a Hugo site to GitHub Pages
-name: Deploy Hugo site to Pages
+# Builds the Hugo site. Pushes to main also deploy it to GitHub Pages; pull requests only build.
+name: Hugo site
+run-name: ${{ github.event_name == 'pull_request' && format('Build PR {0}', github.event.pull_request.number) || 'Deploy to Pages' }}
 
 on:
   # Runs on pushes targeting the default branch

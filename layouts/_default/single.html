@@ -21,7 +21,7 @@
       </h1>
       {{ with .Params.author | default .Site.Params.author }}
       <p class="tracked">
-        {{ $.Render "by" }} <strong>
+        {{ i18n "by" }} <strong>
         {{- if reflect.IsSlice . -}}
             {{ delimit . ", " | markdownify }}
         {{- else -}}
@@ -49,7 +49,7 @@
       {{ end }}
     </header>
     {{/*  <div style="background-color: red; height: 50px;">TESTING SINGLE from layouts/default </div>  */}}
-    <div class="nested-copy-line-height lh-copy {{ $.Param "post_content_classes"  | default "serif"}} f4 nested-links {{ $.Param "text_color" | default "mid-gray" }} {{ cond (eq $.Site.Language.LanguageDirection "rtl") "pl4-l" "pr4-l" }} w-100">
+    <div class="nested-copy-line-height lh-copy {{ $.Param "post_content_classes"  | default "serif"}} f4 nested-links {{ $.Param "text_color" | default "mid-gray" }} {{ cond (eq $.Site.Language.Direction "rtl") "pl4-l" "pr4-l" }} w-100">
       {{- .Content -}}
       {{- partial "tags.html" . -}}
       <div class="mt6 instapaper_ignoref">

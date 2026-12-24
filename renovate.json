@@ -4,6 +4,12 @@
     "local>OsirisTerje/.github",
     "config:recommended"
   ],
+  "packageRules": [
+    {
+      "matchDepNames": ["gohugoio/hugo"],
+      "extends": ["schedule:weekly"]
+    }
+  ],
   "customManagers": [
     {
       "customType": "regex",
